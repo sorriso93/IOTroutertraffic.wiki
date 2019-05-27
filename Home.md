@@ -103,5 +103,4 @@ String getcommonlinkproperties = "GetCommonLinkProperties";
 
 String linkpropertiesresult = "NewPhysicalLinkStatus";
 
-String _service = "\"urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1\"";
-`
+String _service = "\"urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1\"";`
