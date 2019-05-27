@@ -1,10 +1,10 @@
 Welcome to the IOTroutertraffic wiki!
 
-* Prototype on breadboard
+# Prototype on breadboard
 [[https://github.com/sorriso93/IOTroutertraffic/blob/master/IMG_1725.jpg]]
 [[https://github.com/sorriso93/IOTroutertraffic/blob/master/IMG_3323.jpg]]
 
-* Introductory Notes
+# Introductory Notes
 I decided to try to develop an IOT traffic statistics for my internet connection becouse I didn't find anything similar to what I needed.
 I'm not a developer, I worked for a little period 20 years ago on on old technology, therefore I want to highlight that for sure it is not the best in class about development style and maybe it is not reliable and I don't guarantee nothing about it.
 Nevertheless I'm using at home and it seems that it can run with no problem for months.
@@ -22,8 +22,7 @@ The sketch has to be compiled with Arduino IDE and uses the following libraries:
 I would also like to thank [ofekp maker of TinyUPnp](https://github.com/ofekp/TinyUPnP) that helped me a lot to understand how to collect the traffic information on my router using IGD UPNP.
 
 
-
-* Instructions
+# Instructions
 Please note that almost for sure you will have to deep dive the UPNP replies of your router in order to use it. I tried to parametrized all tokens in order to simplify porting to other routers by I do not guarantee it will be simple.
 
 After having installed all libraries reported above in Arduino IDE, it will be needed to modify in preferences all variables you need to adapt to your UPNP replies coming from the router or Internet Gateway.
@@ -41,7 +40,6 @@ My UPNP API are available calling the two pages below:
 1. http://192.168.0.1:49152/gatedesc.xml
 1. http://192.168.0.1:49152/gateicfgSCPD.xml
 opening it on a browser allowed me to identify the post calls and then, via postman, I built the routines to collect traffic data from pages.
-
 
 `String _ip = "http://192.168.0.1";
 String _port = "49152";
