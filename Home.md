@@ -13,11 +13,17 @@ Please note I would like to thanks all guys developing on arduino and releasing 
 The sketch has to be compiled with Arduino IDE and uses the following libraries:
 
 [TFT_eSPI by Bodmer](https://github.com/Bodmer/TFT_eSPI)
+
 [WIFI Manager by tzapu](https://github.com/tzapu/WiFiManager)
+
 [ArduinoJson by bblanchon](https://github.com/bblanchon/ArduinoJson)
+
 [PubSubClient by knolleary](https://github.com/knolleary/pubsubclient)
+
 [ESP8266 Ping by dancol90](https://github.com/dancol90/ESP8266Ping)
+
 [Timezone by JChristensen](https://github.com/JChristensen/Timezone)
+
 
 I would also like to thank [ofekp maker of TinyUPnp](https://github.com/ofekp/TinyUPnP) that helped me a lot to understand how to collect the traffic information on my router using IGD UPNP.
 
