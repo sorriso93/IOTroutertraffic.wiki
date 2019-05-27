@@ -27,6 +27,7 @@ Please note that almost for sure you will have to deep dive the UPNP replies of 
 
 After having installed all libraries reported above in Arduino IDE, it will be needed to modify in preferences all variables you need to adapt to your UPNP replies coming from the router or Internet Gateway.
 
+
 **MQTT configuration**
 It is possible to have one IOTroutertraffic querying the router and publish data to MQTT queue (I have it on a raspberry in my LAN) and many others IOTroutertraffic subscribing the queue to visualize data. In this way you don't overload the router with additional requests if you, as me, need two or three IOTroutertraffic placed in different rooms at home.
 
@@ -35,7 +36,9 @@ It is possible to have one IOTroutertraffic querying the router and publish data
 #define MQTT_Y //use MQTT (publisher or subscriber)
 #define publisher // publisher or subscriber of MQTT`
 
+
 **Internet Gateway / router address and upnp call path**
+
 My UPNP API are available calling the two pages below:
 1. http://192.168.0.1:49152/gatedesc.xml
 1. http://192.168.0.1:49152/gateicfgSCPD.xml
@@ -52,7 +55,9 @@ int max_download_rate = 7000;
 int max_upload_rate = 800;
 unsigned long max_speed_r, max_speed_s = 0;`
 
+
 **Tokens to isolate traffic data from UPNP pages of my router**
+
 `//---------- UPNP IDG configuration
 //actions&services available on my router
 String gettotalbytesreceived = "GetTotalBytesReceived";
