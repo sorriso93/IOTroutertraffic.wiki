@@ -13,10 +13,12 @@ Nevertheless I'm using at home and it seems that it can run with no problem for 
 I'm releasing, also if it not a good example of development, to recognize all the exceptional works made by other guys in the open arena.
 Please note I would like to thanks all guys developing on arduino and releasing their exceptional work for free, obviously first who developed the libraries used in my work.
 The sketch has to be compiled with Arduino IDE and uses the following libraries:
-* [[https://github.com/bblanchon/ArduinoJson][ArduinoJson by bblanchon]]
-* [[https://github.com/tzapu/WiFiManager][WIFI Manager by tzapu]]
-* [[https://github.com/Bodmer/TFT_eSPI][TFT_eSPI by Bodmer]]
-* [[https://github.com/dancol90/ESP8266Ping][ESP8266 Ping by dancol90]]
+
+1. [[https://github.com/Bodmer/TFT_eSPI][TFT_eSPI by Bodmer]]
+1. [[https://github.com/tzapu/WiFiManager][WIFI Manager by tzapu]]
+1. [[https://github.com/bblanchon/ArduinoJson][ArduinoJson by bblanchon]]
+1. [PubSubClient by knolleary](https://github.com/knolleary/pubsubclient)
+1. [[https://github.com/dancol90/ESP8266Ping][ESP8266 Ping by dancol90]]
 
 I would also like to thank [[https://github.com/ofekp/TinyUPnP][ofekp maker of TinyUPnp]] that helped me a lot to understand I to collect the traffic information on my router using IGD UPNP.
 
