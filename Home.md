@@ -31,6 +31,7 @@ Please note that almost for sure you will have to deep dive the UPNP replies of 
 
 After having installed all libraries reported above in Arduino IDE, it will be needed to modify in preferences all variables you need to adapt to your UPNP replies coming from the router or Internet Gateway.
 
+**PLEASE REMEMBER TO USE correct "User_Setup_routerstats32.h" copying it in TFT espi folder library and renaming it ""User_Setup.h"**
 
 
 ***
