@@ -29,7 +29,7 @@ I would also like to thank [ofekp maker of TinyUPnp](https://github.com/ofekp/Ti
 # Instructions
 Please note that almost for sure you will have to deep dive the UPNP replies of your router in order to use it. I tried to parametrized all tokens in order to simplify porting to other routers by I do not guarantee it will be simple.
 
-After having installed all libraries reported above in Arduino IDE, it will be needed to modify in preferences all variables you need to adapt to your UPNP replies coming from the router or Internet Gateway.
+After having installed all libraries reported above in Arduino IDE, it will be needed to modify in preferences.h all variables you need to adapt to your UPNP replies coming from the router or Internet Gateway.
 
 **PLEASE REMEMBER TO USE correct "User_Setup_routerstats32.h" copying it in TFT espi folder library and renaming it ""User_Setup.h"**
 
