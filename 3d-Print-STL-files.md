@@ -1,1 +1,1 @@
-In the home you can find also stl files to be printed for 2.4 and 3.2 LCD displays you can easily find on AliExpress
+In the home you can find also stl files to be printed for 2.8 and 3.2 LCD displays you can easily find on AliExpress
