@@ -114,3 +114,8 @@ String getcommonlinkproperties = "GetCommonLinkProperties";
 String linkpropertiesresult = "NewPhysicalLinkStatus";
 
 String _service = "\"urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1\"";`
+
+
+**Final result with 3d printed box (design available)**
+
+![final boxed version](https://github.com/sorriso93/IOTroutertraffic/blob/master/img/IMG_1341.JPG)
