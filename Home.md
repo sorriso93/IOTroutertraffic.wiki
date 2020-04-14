@@ -1,7 +1,7 @@
 Welcome to the IOTroutertraffic wiki!
 
 # Prototype on breadboard
-[[https://github.com/sorriso93/IOTroutertraffic/blob/master/IMG_3323.jpg]]
+![](https://github.com/sorriso93/IOTroutertraffic/blob/master/img/IMG_3323.jpg)
 
 # Introductory Notes
 I decided to try to develop an IOT traffic statistics for my internet connection becouse I didn't find anything similar to what I needed.
@@ -116,6 +116,10 @@ String linkpropertiesresult = "NewPhysicalLinkStatus";
 String _service = "\"urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1\"";`
 
 
-**Final result with 3d printed box (design available)**
+**Final result with 3d printed box (design available) and Grafana dashboard (via MQTT)**
 
 ![final boxed version](https://github.com/sorriso93/IOTroutertraffic/blob/master/img/IMG_1341.JPG)
+
+![Grafana dashboard](https://github.com/sorriso93/IOTroutertraffic/blob/master/img/grafana_dashboard.png)
+
+![Connection schema](https://github.com/sorriso93/IOTroutertraffic/blob/master/img/pcb%20schematics.jpg)
