@@ -1,7 +1,7 @@
 Welcome to the IOTroutertraffic wiki!
 
 # Prototype on breadboard
-![](https://github.com/sorriso93/IOTroutertraffic/blob/master/img/IMG_3323.jpg)
+![](https://github.com/sorriso93/IOTroutertraffic/blob/master/img/IMG_1341.JPG)
 
 # Introductory Notes
 I decided to try to develop an IOT traffic statistics for my internet connection becouse I didn't find anything similar to what I needed.
