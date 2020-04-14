@@ -1,4 +1,3 @@
-Welcome to the IOTroutertraffic wiki
 ![](https://github.com/sorriso93/IOTroutertraffic/blob/master/img/IMG_1341.JPG)
 
 # Introductory Notes
