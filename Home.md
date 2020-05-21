@@ -19,6 +19,8 @@ The sketch has to be compiled with Arduino IDE and uses the following libraries:
 
 [Timezone by JChristensen](https://github.com/JChristensen/Timezone)
 
+[Influx DB client for Arduino by Tobias Schuerg](https://github.com/tobiasschuerg/InfluxDB-Client-for-Arduino)
+
 
 I would also like to thank [ofekp maker of TinyUPnp](https://github.com/ofekp/TinyUPnP) that helped me a lot to understand how to collect the traffic information on my router using IGD UPNP.
 
